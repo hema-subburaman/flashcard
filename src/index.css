@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body{
+  background-color: #eee;
+}
+
+.transform-style-3d { transform-style: preserve-3d; }
+.backface-hidden { backface-visibility: hidden; }
+.rotate-y-180 { transform: rotateY(180deg); }
+
+/* Desktop (default) */
+.grid-board {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+/* Laptop screens (1024px - 1366px) */
+@media (max-width: 1366px) {
+  .grid-board {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+  }
+}
+
+/* Tablet screens (768px - 1024px) */
+@media (max-width: 1024px) {
+  .grid-board {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+/* Mobile screens (max 640px) */
+@media (max-width: 640px) {
+  .grid-board {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+}
+
